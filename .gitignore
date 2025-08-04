@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+MANIFEST
+
+
+.DS_Store
+
+.pdm.toml
+.pdm-python
+.pdm-build/
+
+__pypackages__/
+
+# Environments
+.env
+.venv
