@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adtech-etl"
+version = "0.1.0"
+description = "ETL pipeline for AdTech data from PostgreSQL to ClickHouse."
+requires-python = ">=3.12"
+
+[tool.setuptools.packages.find]
+where = ["src"]  # Look for packages in the 'src' directory
