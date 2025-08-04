@@ -71,7 +71,7 @@ docker-compose up --build -d
 *(Note: Ensure you have your local Python dependencies like `psycopg` installed, ideally in a virtual environment.)*
 
 ```bash
-python seed/main.py --advertisers 5 --campaigns 10 --impressions 200
+python seed/main.py batch --advertisers 5 --campaigns 10 --impressions 200
 ```
 Your PostgreSQL database now contains fresh data.
 
