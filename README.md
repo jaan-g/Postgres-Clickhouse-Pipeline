@@ -68,7 +68,7 @@ docker-compose up --build -d
 
 <!-- To give the pipeline some data to work with, run the seeder application. This script connects to the running PostgreSQL container and populates it with test data. -->
 
-*(Note: Ensure you have your local Python dependencies like `psycopg` `cliuckhouse-driver` installed, ideally in a virtual environment.)*
+*(Note: Ensure you have your local Python dependencies like `psycopg` installed, ideally in a virtual environment.)*
 
 ```bash
 python seed/main.py --advertisers 5 --campaigns 10 --impressions 200
